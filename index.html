@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RemoveBG Studio</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>✂️ RemoveBG Studio</b><button id="new" hidden>Nova imagem</button></header>
+<p id="msg" role="alert" hidden></p>
+<main>
+<section id="home">
+  <h1>Tire o fundo da sua foto</h1>
+  <p>A inteligência artificial recorta, você ajusta os detalhes.</p>
+  <label id="drop" tabindex="0"><span>🖼️</span><strong>Enviar imagem</strong><small>ou arraste aqui. JPG, PNG ou WEBP, até 12 MB</small>
+  <input id="file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+</section>
+<section id="editor" hidden>
+  <div id="stage"><canvas id="view"></canvas><div id="load" hidden><i></i>Removendo o fundo…</div></div>
+  <div id="panel" class="glass">
+    <div class="row">
+      <button data-tool="move" class="on">✋ Mover</button><button data-tool="erase">🧽 Apagar</button><button data-tool="restore">🖌️ Restaurar</button>
+      <button id="undo">↶ Desfazer</button><button id="redo">↷ Refazer</button>
+      <button id="out">➖ Zoom</button><button id="in">➕ Zoom</button><button id="fit">Ajustar</button>
+    </div>
+    <label>Tamanho do pincel<input id="size" type="range" min="5" max="150" value="35"></label>
+    <label>Antes e depois (arraste)<input id="compare" type="range" min="0" max="100" value="0"></label>
+    <div class="row">Fundo:
+      <button data-bg="">Transparente</button><button data-bg="#ffffff">Branco</button><button data-bg="#111111">Preto</button><button data-bg="#6d28d9">Roxo</button>
+      <input id="color" type="color" value="#2563eb" aria-label="Outra cor">
+      <label class="btn">🏞️ Imagem<input id="bgfile" type="file" accept="image/*" hidden></label>
+    </div>
+  </div>
+  <div id="export" class="glass"><h2>Exportar</h2>
+    <div class="row"><button id="png">⬇ PNG transparente</button><button id="jpg">⬇ JPG com fundo</button></div>
+    <small>O JPG usa o fundo escolhido (branco se estiver transparente).</small></div>
+</section>
+</main><script src="app.js"></script></body></html>

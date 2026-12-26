@@ -1,0 +1,20 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;color:#f4f2ff;font:15px system-ui,sans-serif;background:radial-gradient(circle at 15% 0,#3b1676,transparent 45%),radial-gradient(circle at 100% 80%,#10296b,transparent 45%),#07060d}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;min-height:64px}
+main{max-width:1100px;margin:auto;padding:0 14px 30px}
+#home{text-align:center;padding-top:6vh;animation:in .5s}h1{font-size:clamp(2rem,8vw,3.6rem);margin:0}
+#drop{display:flex;flex-direction:column;align-items:center;gap:8px;margin:28px auto;max-width:560px;padding:48px 16px;border:2px dashed #8b5cf6;border-radius:24px;background:#ffffff0d;cursor:pointer;transition:.25s}
+#drop:hover,#drop.over{background:#8b5cf633;transform:scale(1.02)}#drop span{font-size:3rem}#drop input{display:none}
+button,.btn{border:1px solid #ffffff22;background:#ffffff12;color:inherit;border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer;transition:.2s}
+button.on,#png,#jpg{background:linear-gradient(135deg,#7c3aed,#2563eb)}button:disabled{opacity:.35}
+#editor{display:grid;gap:12px;animation:in .4s}
+#stage{position:relative;height:55vh;overflow:hidden;display:grid;place-items:center;background:#000a;border-radius:16px;touch-action:none}
+#view{max-width:96%;max-height:53vh;background:repeating-conic-gradient(#ccc 0 25%,#fff 0 50%) 0/20px 20px}
+#load{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;background:#07060ddd}
+#load i{width:48px;height:48px;border:5px solid #ffffff22;border-top-color:#8b5cf6;border-radius:50%;animation:spin 1s linear infinite}
+.glass{background:#ffffff0d;backdrop-filter:blur(14px);border:1px solid #ffffff1a;border-radius:16px;padding:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#panel>label{display:block;margin:12px 0}input[type=range]{width:100%;accent-color:#8b5cf6}
+#msg{margin:0 14px 10px;padding:12px;border-radius:10px;background:#7f1d3f}h2{margin:0 0 10px}
+@media(min-width:850px){#editor{grid-template-columns:1fr 340px}#stage{grid-row:span 2;height:80vh}#view{max-height:78vh}}
+@keyframes spin{to{transform:rotate(1turn)}}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:3s!important;transition:none!important}}
